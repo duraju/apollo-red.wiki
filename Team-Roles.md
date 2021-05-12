@@ -1,16 +1,16 @@
 ### Damien Raju
-AI/ML Library utilisation and research
-Interfacing with FLiR infrared technology
+* AI/ML Library utilisation and research
+* Interfacing with FLiR infrared technology
 
 ### Jarrod Bennett
-Dashboard interfacing
-Interfacing with FLiR infrared technology
+* Dashboard interfacing
+* Interfacing with FLiR infrared technology
 
 ### Jesse Ruffini
-AI/ML Library utilisation and research
-Interfacing with FLiR infrared technology
+* AI/ML Library utilisation and research
+* Interfacing with FLiR infrared technology
 
 ### Pacifique Rukiza
-Dashboard interfacing
-Interfacing with FLiR infrared technology
+* Dashboard interfacing
+* Interfacing with FLiR infrared technology
 
