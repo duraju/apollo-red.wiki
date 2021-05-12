@@ -1,4 +1,4 @@
-## Heart Rate detection using FLiR Infrared Imaging Sensor
+# Heart Rate detection using FLiR Infrared Imaging Sensor
 ### Short Name: Apollo-Red
 
 ## Requirements:
