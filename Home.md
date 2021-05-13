@@ -1,6 +1,6 @@
 # Heart Rate detection using FLiR Infrared Imaging Sensor
 ### Short Name: Apollo-Red
-### Team Member: Pacifique Rukiza, Damien Raju, Jesse Ruffini, Jerrod Bennet
+### Team Members: Pacifique Rukiza, Damien Raju, Jesse Ruffini, Jerrod Bennet
 ## Purpose:
 todo:
 ## Requirements:
