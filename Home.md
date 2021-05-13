@@ -23,6 +23,6 @@ todo:
   * Tango IO
 
 # Explanation:
-todo: Here we explain the hardware and software are used to achieve the purpose/objective of the project
+todo: Here we explain how the hardware and software are used to achieve the purpose/objective of the project
 
 
