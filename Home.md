@@ -11,7 +11,7 @@ todo:
 * Measure breath rate using FLiR thermal imaging
 * Measure head temperature
 * Turn into COVID-19 (or general fever) detector. Result to be displayed on the dashboard
-# Parts and Platform Used:
+# Parts and Platforms Used:
 ## Hardware
   1. 1X Particle Argon Board https://docs.particle.io/argon/
   2. 1x nRF52840 Dongle https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle
