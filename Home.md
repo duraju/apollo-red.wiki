@@ -1,6 +1,8 @@
 # Heart Rate detection using FLiR Infrared Imaging Sensor
 ### Short Name: Apollo-Red
-
+### Team Member: Pacifique Rukiza, Damien Raju, Jesse Ruffini, Jerrod Bennet
+## Purpose:
+todo:
 ## Requirements:
 * Measure heart rate of a person using the FLiR infrared imaging sensor
 * Use AI/ML libraries to accurately measure the heart rate of person
