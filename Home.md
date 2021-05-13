@@ -20,7 +20,7 @@ todo:
 ## Software SDKs, and APIs
   * Python
   * Zephyr RTOS
-  * Tango IO
+  * Tago IO
 
 # Explanation:
 todo: Here we explain how the hardware and software are used to achieve the purpose/objective of the project
