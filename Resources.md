@@ -1,7 +1,6 @@
 ## Datasheets and FLiR Documentation
-https://www.flir.com.au/oem/adas/adas-dataset-form/
-https://core-electronics.com.au/flir-lepton-2-5-thermal-imaging-module.html
-https://cdn.sparkfun.com/assets/d/4/d/6/c/Getting-Started-Guide-16465-FLiR_Lepton_8760_-_Thermal_Imaging_Module.pdf
+https://core-electronics.com.au/flir-lepton-2-5-thermal-imaging-module.html  
+https://cdn.sparkfun.com/assets/d/4/d/6/c/Getting-Started-Guide-16465-FLiR_Lepton_8760_-_Thermal_Imaging_Module.pdf  
 
 ## AI/ML
 https://www.flir.com.au/oem/adas/adas-dataset-form/
