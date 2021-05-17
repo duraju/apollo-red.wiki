@@ -6,4 +6,5 @@ https://cdn.sparkfun.com/assets/d/4/d/6/c/Getting-Started-Guide-16465-FLiR_Lepto
 https://www.flir.com.au/oem/adas/adas-dataset-form/
 
 ## Other
-http://www.irphouse.com/ijert18/ijertv11n3_09.pdf
+http://www.irphouse.com/ijert18/ijertv11n3_09.pdf  
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5982845/
