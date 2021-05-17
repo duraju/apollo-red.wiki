@@ -1,6 +1,10 @@
 # Heart Rate detection using FLiR Infrared Imaging Sensor
 ### Short Name: Apollo-Red
-### Team Members: Damien Raju, Jarrod Bennett, Jesse Ruffini, Pacifique Rukiza
+### Team Members: 
+- Damien Raju
+- Jarrod Bennett
+- Jesse Ruffini
+- Pacifique Rukiza
 ## Purpose:
 This wiki page provides proof of concepts that document the development of the Kardia-S1 device from the preliminary to the design stage.
 ## Requirements:
