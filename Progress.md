@@ -6,3 +6,4 @@
 * Resources links added
 
 ### 17/05/2021
+* Software flowcharts added
