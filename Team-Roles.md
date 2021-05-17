@@ -2,6 +2,7 @@
 * AI/ML Library utilisation and research
 * Python real-time camera display
 * Interfacing with FLiR infrared technology
+* Software flowcharts
 
 ### Jarrod Bennett
 * Dashboard interfacing
