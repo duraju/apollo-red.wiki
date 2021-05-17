@@ -18,8 +18,17 @@ The purpose of this wiki page is to provide proof of concepts that document the 
 # Parts and Platforms Used:
 ## Hardware
   1. 1X Particle Argon Board https://docs.particle.io/argon/
+
+![Part Image](https://github.com/duraju/apollo-red/blob/main/images/Screen%20Shot%202021-05-18%20at%201.57.17%20am.png)
+
   2. 1x nRF52840 Dongle https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle
+
+![Part Image](https://github.com/duraju/apollo-red/blob/main/images/Screen%20Shot%202021-05-18%20at%201.59.16%20am.png)
+
   3. 1x FLiR Infrared Imaging Sensor https://www.sparkfun.com/products/15948
+
+![Part Image](https://github.com/duraju/apollo-red/blob/main/images/Screen%20Shot%202021-05-18%20at%202.00.14%20am.png)
+
 ## Software SDKs, and APIs
   * Python
   * Zephyr RTOS
