@@ -13,3 +13,5 @@
 ### 17/05/2021
 * Research appropriate APIs for the FLir sensor and AI 
 * Implementing device design specifications
+* 75% Completion of python image processing codes
+* 60% completion of the base codes
