@@ -2,15 +2,15 @@
 The success of the project will be measured by
 
 1. Ability to communicate with FLiR sensor module
-2. Ability to transfer data to for processing over a network
+2. Ability to transfer data for processing over a network
 3. Ability to accurately track and identify test subject
 4. Ability to measure heart rate, breath rate and temperature of individual from sensor data
 5. Ability to send test subject measurements to dashboard for online viewing
 
 ### System Overview
+
 ## Hardware Architecture 
-
-
+![CSSE4011 Hardware Architecture](https://github.com/duraju/apollo-red/blob/main/images/Screen%20Shot%202021-05-18%20at%2012.59.01%20am.png)
 
 ## Message Protocol
 
