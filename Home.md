@@ -22,7 +22,5 @@ todo:
   * Tago IO
   * C/C++
 
-# Explanation:
-todo: Here we explain how the hardware and software are used to achieve the purpose/objective of the project
-
-
+# Project Description:
+The base project involves measuring the heart rate of a person using a FLiR infrared imaging sensor, using machine learning models to accurately measure the heart rate of both stationary and in motion test subjects and report measurements to a web dashboard.
