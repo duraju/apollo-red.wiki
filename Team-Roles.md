@@ -1,5 +1,6 @@
 ### Damien Raju
 * AI/ML Library utilisation and research
+* Python real-time camera display
 * Interfacing with FLiR infrared technology
 
 ### Jarrod Bennett
@@ -8,6 +9,7 @@
 
 ### Jesse Ruffini
 * AI/ML Library utilisation and research
+* Python real-time camera display
 * Interfacing with FLiR infrared technology
 
 ### Pacifique Rukiza
