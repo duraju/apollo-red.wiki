@@ -11,5 +11,5 @@
 
 # In Progress
 ### 17/05/2021
-* Research appropripriate APIs for the FLir sensor
-* Implementing design specifications
+* Research appropriate APIs for the FLir sensor and AI 
+* Implementing device design specifications
