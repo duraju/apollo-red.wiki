@@ -1,1 +1,0 @@
-Kardia-S1
