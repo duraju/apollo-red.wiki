@@ -10,8 +10,10 @@ The success of the project will be measured by
 ### System Overview
 
 ## Hardware Architecture 
+### Block Diagram
 ![CSSE4011 Hardware Architecture](https://github.com/duraju/apollo-red/blob/main/images/Screen%20Shot%202021-05-18%20at%2012.59.01%20am.png)
-
+### System diagram
+![CSSE4011 Hardware Architecture](https://github.com/duraju/apollo-red/blob/main/images/Screen%20Shot%202021-05-18%20at%201.40.25%20am.png)
 ## Message Protocol
 
 ## Software Flowcharts
