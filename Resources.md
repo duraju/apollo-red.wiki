@@ -4,7 +4,8 @@ https://www.sparkfun.com/products/15948
 https://cdn.sparkfun.com/assets/d/4/d/6/c/Getting-Started-Guide-16465-FLiR_Lepton_8760_-_Thermal_Imaging_Module.pdf  
 
 ## AI/ML
-https://www.flir.com.au/oem/adas/adas-dataset-form/
+https://www.flir.com.au/oem/adas/adas-dataset-form/  
+http://uu.diva-portal.org/smash/get/diva2:1275338/FULLTEXT01.pdf
 
 ## Other
 http://www.irphouse.com/ijert18/ijertv11n3_09.pdf  
