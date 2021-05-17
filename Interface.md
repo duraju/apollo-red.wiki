@@ -15,4 +15,5 @@ The success of the project will be measured by
 ## Message Protocol
 
 ## Software Flowcharts
-![software_flowcharts](![CSSE4011 Software Flow Diagrams](https://user-images.githubusercontent.com/53457151/118476195-8dd8e280-b750-11eb-8ee2-9d6ceaefe33b.png))
+![software_flowcharts](![CSSE4011 Software Flow Diagrams](https://user-images.githubusercontent.com/53457151/118476195-8dd8e280-b750-11eb-8ee2-9d6ceaefe33b.png))  
+![CSSE4011 Firmware Flow Diagrams](https://user-images.githubusercontent.com/53457151/118477083-a72e5e80-b751-11eb-8302-76176a99135d.png)
