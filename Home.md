@@ -6,7 +6,7 @@ Jarrod Bennett
 Jesse Ruffini  
 Pacifique Rukiza
 ## Purpose:
-This wiki page provides proof of concepts that document the development of the Kardia-S1 device from the preliminary to the design stage.
+The purpose of this wiki page is to provide proof of concepts that document the development of the Kardia-S1 device from the preliminary to the design stage.
 ## Requirements:
 * Measure heart rate of a person using the FLiR infrared imaging sensor
 * Use AI/ML libraries to accurately measure the heart rate of person
