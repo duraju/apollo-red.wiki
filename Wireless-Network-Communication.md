@@ -1,5 +1,5 @@
 # Network Topology
-The network topology is a Bluetooth connection between the particle argon (with the FLiR sensor) and the nrf dongle (the base station, connected to the PC for processing). The base station acts as the central device for the Bluetooth connection and scans for the sensor unit. Once a connection is established, communication between the devices is based on GATT updates.
+The network topology is a Bluetooth (BLE) connection between the particle argon (with the FLiR sensor) and the nrf dongle (the base station, connected to the PC for processing). The base station acts as the central device for the Bluetooth connection and scans for the sensor unit. Once a connection is established, communication between the devices is based on GATT updates.
 
 # Network protocols used
 Due to the required data rate and data volume (discussed below), a Bluetooth connection will be used for communication from the particle argon (the sensor unit) and the nrf dongle (the base station). A Bluetooth service will be established using the Bluetooth Generic Attribute Protocol (GAP).
