@@ -8,6 +8,8 @@
 * Set up a dashboard to display data
 ### 17/05/2021
 * Software flowcharts added
+### 18/05/2021
+* Project milestone wiki completed
 
 # In Progress
 ### 15/05/2021
