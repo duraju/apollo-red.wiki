@@ -5,9 +5,9 @@
 * Software flowcharts
 
 ### Jarrod Bennett
-* Dashboard interfacing
-* Interfacing with FLiR infrared technology
-* Bluetooth communication protocols
+* Interfacing the data collected from the base station device to the dashboard
+* Interfacing the Particle Argon with the FLiR sensor
+* Bluetooth LE communications from the Particle Argon to the base station device.
 
 ### Jesse Ruffini
 * AI/ML Library utilisation and research
