@@ -1,4 +1,6 @@
-This project involves is based around using an FLiR sensor module to detect various properties of a test subject. The system will measure the heart rate, breath rate and temperature of the test subject and output the results to an online dashboard for viewing.  
+# Project Description:
+ The base project involves measuring the heart rate of a person using a FLiR infrared imaging sensor, using machine learning models to 
+ accurately measure the heart rate of both stationary and in motion test subjects and report measurements to a web dashboard.
 
 ## Requirements
 * Measure heart rate of a person using the FLiR infrared imaging sensor
