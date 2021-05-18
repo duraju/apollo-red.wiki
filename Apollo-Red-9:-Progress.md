@@ -10,8 +10,10 @@
 * Software flowcharts added
 
 # In Progress
+### 15/05/2021
+Work began on developing Bluetooth connection between sensor unit and base station.  
 ### 17/05/2021
-* Research appropriate APIs for the FLir sensor and AI 
+* Research appropriate APIs for the FLiR sensor and AI 
 * Implementing device design specifications
 * 75% Completion of python image processing codes
 * 60% completion of the base codes
