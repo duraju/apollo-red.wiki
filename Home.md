@@ -36,6 +36,7 @@ The purpose of this wiki page is to provide proof of concepts that document the 
   * C/C++
   * VS code
   * PyCharm
+  * Mbed online compiler
 
 # Project Description:
  The base project involves measuring the heart rate of a person using a FLiR infrared imaging sensor, using machine learning models to 
