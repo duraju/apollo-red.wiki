@@ -10,6 +10,10 @@
 * Software flowcharts added
 ### 18/05/2021
 * Project milestone wiki completed
+### 19/05/2021
+* Received knowledge of exact equipment being used
+### 20/05/2021
+* Refined KPIs
 
 # In Progress
 ### 15/05/2021
