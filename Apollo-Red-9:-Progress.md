@@ -9,6 +9,9 @@
 ### 17/05/2021
 * Software flowcharts added
 ### 18/05/2021
+* System Overview page completed
+* Sensor Integration page completed
+* Wireless Network Communication page completed
 * Project milestone wiki completed
 ### 19/05/2021
 * Received knowledge of exact equipment being used
