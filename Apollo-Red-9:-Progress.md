@@ -24,5 +24,5 @@ Work began on developing Bluetooth connection between sensor unit and base stati
 ### 17/05/2021
 * Research appropriate APIs for the FLiR sensor and AI 
 * Implementing device design specifications
-* 75% Completion of python image processing
+* 75% Completion of Python image processing
 * 60% completion of the base firmware
