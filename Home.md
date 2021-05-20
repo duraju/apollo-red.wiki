@@ -29,6 +29,10 @@ The purpose of this wiki page is to provide proof of concepts that document the 
 
 ![Part Image](https://github.com/duraju/apollo-red/blob/main/images/Screen%20Shot%202021-05-18%20at%202.00.14%20am.png)
 
+  4. 1x B-L475E-IOT01A Discovery kit https://www.digikey.com/htmldatasheets/production/2263149/0/0/1/b-l475e-iot01a-user-manual.html 
+
+![Part Image](https://github.com/duraju/apollo-red/blob/main/images/Screen%20Shot%202021-05-20%20at%207.16.20%20pm.png)
+
 ## Software SDKs, and APIs
   * Python
   * Zephyr RTOS
