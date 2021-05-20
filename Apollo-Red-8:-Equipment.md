@@ -13,4 +13,5 @@
 ![Part Image](https://github.com/duraju/apollo-red/blob/main/images/Screen%20Shot%202021-05-18%20at%202.00.14%20am.png)
 
   4. 1x PureThermal2 - FLiR Lepton Smart I/O Board https://www.sparkfun.com/products/14670
+
 ![Part Image](https://user-images.githubusercontent.com/53457151/118928080-0ffe1c80-b986-11eb-881f-19b3b14bed5c.jpg)
