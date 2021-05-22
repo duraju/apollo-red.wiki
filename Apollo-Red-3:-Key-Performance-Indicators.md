@@ -3,7 +3,7 @@ The success of the project will be measured by
 
 1. Ability to communicate with FLiR sensor module  
 -- Retrieve image data over SPI interface  
--- Show real time image/video data on GUI interface  DONE
+-- Show real time image/video data on GUI interface  **DONE**  
 -- Configure sensor over I2C interface
 2. Ability to transfer data for processing over a network  
 -- Configuring the Bluetooth LE connection/network  
