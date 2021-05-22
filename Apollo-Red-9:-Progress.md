@@ -17,7 +17,9 @@
 * Received knowledge of exact equipment being used
 ### 20/05/2021
 * Refined KPIs
-
+### 21/05/2021
+* Hardware acquired
+* Able to get real-time video data displaying on Python GUI
 # In Progress
 ### 15/05/2021
 Work began on developing Bluetooth connection between sensor unit and base station.  
