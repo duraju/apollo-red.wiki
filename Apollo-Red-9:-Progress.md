@@ -20,6 +20,10 @@
 ### 21/05/2021
 * Hardware acquired
 * Able to get real-time video data displaying on Python GUI
+### 22/05/2022
+* RGB to temperature ML model setup
+* Dev Kit board able to send data through an Arduino
+* Serial data processing on Python side
 # In Progress
 ### 15/05/2021
 Work began on developing Bluetooth connection between sensor unit and base station.  
