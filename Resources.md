@@ -11,4 +11,5 @@ http://uu.diva-portal.org/smash/get/diva2:1275338/FULLTEXT01.pdf
 
 ## Other
 http://www.irphouse.com/ijert18/ijertv11n3_09.pdf  
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5982845/
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5982845/  
+https://lepton.flir.com/application-notes/people-finding-with-a-lepton/
