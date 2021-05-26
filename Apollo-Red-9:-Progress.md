@@ -24,6 +24,9 @@
 * RGB to temperature ML model setup
 * Dev Kit board able to send data through an Arduino
 * Serial data processing on Python side
+### 26/05/2022
+* Able to show a breath rate
+* GUI layout to show all values
 # In Progress
 ### 15/05/2021
 Work began on developing Bluetooth connection between sensor unit and base station.  
