@@ -41,4 +41,9 @@ Work began on developing Bluetooth connection between sensor unit and base stati
 * Implementing device design specifications
 * 90% Completion of Python image processing
 * 80% completion of the base firmware
-* 100% Completion of an application for publishing data to the dash board
+* 100% Completion of an application for publishing data to the dashboard
+
+### 28/05/2021
+
+* 100% Project completion
+
